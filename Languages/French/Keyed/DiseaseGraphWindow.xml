@@ -13,8 +13,8 @@
   <DIPT_DGW_EstGatheringData>(est. - collecte de données)</DIPT_DGW_EstGatheringData>
   <DIPT_DGW_LegendImmunity>Immunité</DIPT_DGW_LegendImmunity>
   <DIPT_DGW_LegendSeverity>Gravité</DIPT_DGW_LegendSeverity>
-  <DIPT_DGW_ImmLine>Imm : {0}% ({1})</DIPT_DGW_ImmLine>
-  <DIPT_DGW_SevLine>Grav : {0}% ({1})</DIPT_DGW_SevLine>
-  <DIPT_DGW_RatePlus>+{0}%/j</DIPT_DGW_RatePlus>
-  <DIPT_DGW_RateMinus>{0}%/j</DIPT_DGW_RateMinus>
+  <DIPT_DGW_ImmLine>Imm : {0} % ({1})</DIPT_DGW_ImmLine>
+  <DIPT_DGW_SevLine>Grav : {0} % ({1})</DIPT_DGW_SevLine>
+  <DIPT_DGW_RatePlus>+{0} %/j</DIPT_DGW_RatePlus>
+  <DIPT_DGW_RateMinus>{0} %/j</DIPT_DGW_RateMinus>
 </LanguageData>

@@ -1,8 +1,8 @@
 <?xml version="1.0" encoding="utf-8"?>
 <LanguageData>
   <!-- FoodPoisoningWindow (Type 7: Food Poisoning) -->
-  <DIPT_FPW_Title>Intoxication Alimentaire - {0}</DIPT_FPW_Title>
-  <DIPT_FPW_Resolving>En voie de guérison…</DIPT_FPW_Resolving>
+  <DIPT_FPW_Title>Intoxication alimentaire - {0}</DIPT_FPW_Title>
+  <DIPT_FPW_Resolving>En voie de guérison...</DIPT_FPW_Resolving>
   <DIPT_FPW_Countdown>Reste {0}h {1}min</DIPT_FPW_Countdown>
   <DIPT_FPW_StageInitial>Initial</DIPT_FPW_StageInitial>
   <DIPT_FPW_StageMajor>Intense</DIPT_FPW_StageMajor>
@@ -22,5 +22,5 @@
   <DIPT_FPW_VerdictWorstComing>Le pire arrive bientôt - préparez-vous</DIPT_FPW_VerdictWorstComing>
   <DIPT_FPW_VerdictHangInThere>Tenez bon, rétablissement dans ~{0}h</DIPT_FPW_VerdictHangInThere>
   <DIPT_FPW_VerdictAlmostWorst>Presque sorti du pire - rétablissement dans ~{0}h</DIPT_FPW_VerdictAlmostWorst>
-  <DIPT_FPW_VerdictAlmostDone>Presque terminé ! ~{0}h restantes</DIPT_FPW_VerdictAlmostDone>
+  <DIPT_FPW_VerdictAlmostDone>Presque terminé ! ~{0}h restantes</DIPT_FPW_VerdictAlmostDone>
 </LanguageData>
